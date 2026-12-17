@@ -1,0 +1,108 @@
+:root {
+  --bg: #1e1e20;
+  --header: #a288a6;
+  --subheading: #bb9bb0;
+  --link: #ccbcbc;
+  --text: #f1e3e4;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Tahoma", sans-serif;
+  line-height: 1.65;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:visited {
+  color: var(--link);
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--text);
+  text-decoration: underline;
+}
+
+.site-header {
+  text-align: center;
+  padding: 2rem 1rem 3rem;
+}
+
+.site-title {
+  margin: 0 0 0.75rem;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--header);
+}
+
+.site-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  color: var(--link);
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.dot {
+  color: var(--link);
+  user-select: none;
+}
+
+.content {
+  max-width: 68ch;
+  padding: 0 1.75rem 3rem;
+}
+
+.section-block {
+  margin-bottom: 2.25rem;
+}
+
+.section-block h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--subheading);
+  letter-spacing: 0.04em;
+}
+
+.section-block p {
+  margin: 0;
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.divider {
+  color: var(--subheading);
+  margin-top: 0.9rem;
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+}
+
+/* azain meri jaan i love you so much 18/12/26 */
